@@ -1,10 +1,12 @@
-# Forever mechanics for guide authors
+# WoW: Forever mechanics by topic
 
-Attributes and combat reviewed 2026-12-28. Spell effects reviewed 2026-12-29. The [original research notes](../../research/mechanics/primary-stats-2026-12-13.txt) preserve the full theorycrafting document. Treat claims outside the reviewed scope below as research leads. Use [attributes.json](attributes.json) and [combat.json](combat.json) as shared inputs. Bundle them at build time for offline guides.
+[Reference manual](../../README.md) · [Rogue ability notes](rogue.md)
+
+Attributes and combat reviewed 2026-12-28. Spell effects reviewed 2026-12-29. The [original research notes](../../research/mechanics/primary-stats-2026-12-13.txt) preserve the full theorycrafting document. Treat claims outside the reviewed scope below as research leads. Use [attributes.json](attributes.json) and [combat.json](combat.json) from the same revision for the calculations below.
 
 ## A few words about gearing and itemization
 
-Start with [the December 28 stats reference, including the full preface](../../research/mechanics/primary-stats-2026-12-28.txt). Both dated references preserve the wording used for players. Follow the qualifications below when using a claim in a guide or calculation.
+Start with [the December 28 stats reference, including the full preface](../../research/mechanics/primary-stats-2026-12-28.txt). Both dated references preserve the wording used for players. Apply the conditions below when interpreting the figures.
 
 Compare what the character actually gains. Item level, armor type and a conventional role label cannot tell you that on their own. A Marksmanship Hunter using Sniper and Lone Wolf may value a different mix of stats than a Hunter who relies on a pet. Before valuing Intellect or bonus healing, identify which talent or ability uses it, what the player is trying to accomplish and what they give up. Do not assign a universal weight by class or specialization.
 
@@ -52,4 +54,4 @@ Count enemies again each tick. For Blizzard R1 and R6, multiply the entire tick 
 
 At +100 SP with full coverage, Blizzard adds 336 across ten enemies and 672 across forty. At forty, 286 for Arcane Explosion and 67.2 for Consecration are **model predictions only**. Seek matched pulls at 20, 21 and 40 before adopting either reduction.
 
-Run `python data/mechanics/check.py` after updating the tables. Recheck dated overrides whenever the client build changes.
+See [Checking a revision](../../README.md#checking-a-revision) for validation instructions. Recheck dated overrides whenever the client build changes.
