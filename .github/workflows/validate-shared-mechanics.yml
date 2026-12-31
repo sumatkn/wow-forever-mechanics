@@ -3,8 +3,10 @@ name: Validate shared mechanics
 on:
   pull_request:
     branches:
-      - guide/horde-rogue-pvp
+      - main
     paths:
+      - 'README.md'
+      - 'AGENTS.md'
       - 'data/mechanics/**'
       - 'research/mechanics/**'
       - '.github/workflows/validate-shared-mechanics.yml'
